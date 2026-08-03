@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: brand-service
+server:
+  port: 8080
+logging:
+  level:
+    root: INFO
+
+# Add more environment-specific properties or profiles as needed
