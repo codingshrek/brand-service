@@ -1,4 +1,4 @@
-package com.paddock.brand;
+package com.paddock.bootstrap;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
